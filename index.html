@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moyo Electrical Installations & Renovations — 5.0★ Electrician | Overport, Durban</title>
+<meta name="description" content="Moyo Electrical Installations & Renovations — professional, 5-star rated electrician in Overport, Durban. Electrical installations, renovations, repairs, fault finding and more. WhatsApp for a fast quote.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#facc15;--charcoal:#111827;--ink:#111827;--body:#4b5563;--muted:#6b7280;--bg:#fff;--soft:#fffbeb;--line:#e5e7eb;--shadow:0 20px 50px -24px rgba(17,24,39,.22);--font:'Plus Jakarta Sans',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;}
+h1,h2,h3{line-height:1.12;font-weight:800;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:12px;font-weight:600;font-size:1rem;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;border:none;}
+.btn:hover{transform:translateY(-2px);}
+.btn-green{background:#25d366;color:#fff;box-shadow:0 10px 26px -10px rgba(37,211,102,.55);}
+.btn-green:hover{filter:brightness(1.04);}
+.btn-yellow{background:var(--yellow);color:#111827;box-shadow:0 10px 26px -10px rgba(250,204,21,.5);}
+.btn-yellow:hover{filter:brightness(1.04);}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);}
+.wa-glyph{width:1.15em;height:1.15em;fill:currentColor;vertical-align:-0.15em;}
+nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px;}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.12rem;}
+.brand img{height:38px;width:38px;object-fit:contain;border-radius:9px;}
+.nav-links{display:flex;gap:26px;font-weight:600;font-size:.95rem;color:var(--body);}
+.nav-links a:hover{color:var(--yellow);}
+.nav-cta{display:flex;gap:10px;}
+.hero{position:relative;color:#fff;background:linear-gradient(135deg,#111827 0%,#4d4d00 100%);}
+.hero::before{content:"";position:absolute;inset:0;background:url('hero.jpg') center/cover no-repeat;opacity:.3;}
+.hero-in{position:relative;max-width:1120px;margin:0 auto;padding:96px 24px;}
+.hero .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);padding:7px 15px;border-radius:999px;font-size:.82rem;font-weight:600;}
+.hero .badge .star{color:var(--yellow);}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);margin:22px 0 18px;max-width:720px;}
+.hero p{font-size:1.18rem;color:#fef9c3;max-width:620px;margin-bottom:30px;}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--line);}
+.stat{padding:26px;text-align:center;}
+.stat .num{font-size:1.9rem;font-weight:800;}
+.stat .lbl{font-size:.82rem;color:#475569;margin-top:4px;font-weight:500;}
+section{padding:84px 0;}
+.sec-head{max-width:640px;margin-bottom:44px;}
+.sec-head .eyebrow{color:#ca8a04;font-weight:700;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin:10px 0 14px;}
+.sec-head p{color:var(--body);font-size:1.06rem;}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+.svc{background:var(--soft);border-radius:16px;padding:28px;border:1px solid var(--line);transition:transform .15s,box-shadow .15s;}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.svc .ic{font-size:1.8rem;margin-bottom:14px;}
+.svc h3{font-size:1.08rem;margin-bottom:8px;}
+.svc p{font-size:.92rem;color:var(--body);}
+.why{background:var(--soft);}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.why-item{background:#fff;border-radius:16px;padding:26px;border:1px solid var(--line);}
+.why-item .ic{font-size:1.7rem;margin-bottom:12px;}
+.why-item h3{font-size:1.02rem;margin-bottom:7px;}
+.why-item p{font-size:.9rem;color:var(--body);}
+.contact{background:linear-gradient(135deg,#111827 0%,#4d4d00 100%);color:#fff;}
+.contact h2{color:#fff;}.contact p{color:#fef9c3;}
+.contact-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;}
+.contact .num{display:block;font-size:1.15rem;font-weight:700;color:#fff;margin-top:18px;}
+footer{padding:26px 0;text-align:center;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);}
+.fab{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);z-index:80;}
+.fab:hover{transform:scale(1.06);}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr);}.nav-links{display:none;}.hero-in{padding:64px 20px;}}
+</style>
+</head>
+<body>
+<svg style="display:none"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+<nav><div class="wrap nav-in">
+  <a class="brand" href="#top"><img src="logo.png" alt="Moyo Electrical logo">Moyo Electrical</a>
+  <div class="nav-links"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#contact">Contact</a></div>
+  <div class="nav-cta"><a class="btn btn-green" href="https://wa.me/27732426199?text=Hi%20Moyo%20Electrical%2C%20I%20need%20an%20electrician"><svg class="wa-glyph"><use href="#wa"/></svg>Get a Quote</a></div>
+</div></nav>
+<header class="hero" id="top">
+  <div class="hero-in">
+    <span class="badge"><span class="star">★ 5.0</span> · Electrician · Overport, Durban</span>
+    <h1>Safe, honest electrical work — done right the first time.</h1>
+    <p>Moyo Electrical Installations & Renovations handles your installations, repairs and rewiring with care and full attention to safety. Rated 5.0★ by Durban homeowners.</p>
+    <div class="actions">
+      <a class="btn btn-green" href="https://wa.me/27732426199?text=Hi%20Moyo%20Electrical%2C%20I%20need%20an%20electrician"><svg class="wa-glyph"><use href="#wa"/></svg>WhatsApp Us Now</a>
+      <a class="btn btn-ghost" href="tel:+27732426199">Call +27 73 242 6199</a>
+    </div>
+  </div>
+</header>
+<div class="stats" style="max-width:1120px;margin:0 auto;">
+  <div class="stat"><div class="num">5.0★</div><div class="lbl">Rated by customers</div></div>
+  <div class="stat"><div class="num">Safe</div><div class="lbl">Certified standard work</div></div>
+  <div class="stat"><div class="num">Honest</div><div class="lbl">Clear quotes upfront</div></div>
+  <div class="stat"><div class="num">Local</div><div class="lbl">Overport & Durban</div></div>
+</div>
+<section id="services"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">What we do</span><h2>Electrical work you can trust</h2><p>From a quick fix to a full renovation — done safely.</p></div>
+  <div class="svc-grid">
+    <div class="svc"><div class="ic">⚡</div><h3>Electrical Installations</h3><p>Wiring, sockets, lighting and full installs.</p></div>
+    <div class="svc"><div class="ic">🛠️</div><h3>Repairs & Fault Finding</h3><p>Track down and fix electrical faults fast.</p></div>
+    <div class="svc"><div class="ic">🏠</div><h3>Renovations & Rewiring</h3><p>Full rewires and upgrade work for your home.</p></div>
+    <div class="svc"><div class="ic">🔌</div><h3>DB Boards & Upgrades</h3><p>Distribution boards, trip switches and upgrades.</p></div>
+    <div class="svc"><div class="ic">💡</div><h3>Lighting</h3><p>Indoor & outdoor lighting, installed neatly.</p></div>
+    <div class="svc"><div class="ic">🛡️</div><h3>Safety Checks</h3><p>Inspections and compliance that protect your home.</p></div>
+  </div>
+</div></section>
+<section class="why" id="why"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Why choose us</span><h2>An electrician you'll call again</h2></div>
+  <div class="why-grid">
+    <div class="why-item"><div class="ic">✅</div><h3>5.0★ Rated</h3><p>Customers rate us 5 stars for a reason.</p></div>
+    <div class="why-item"><div class="ic">🛡️</div><h3>Safety First</h3><p>Every job done to proper standard.</p></div>
+    <div class="why-item"><div class="ic">💰</div><h3>Honest Pricing</h3><p>Clear quote before we start.</p></div>
+    <div class="why-item"><div class="ic">⏱️</div><h3>Reliable</h3><p>We show up and finish the job.</p></div>
+  </div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+  <div class="sec-head" style="margin-bottom:0;"><span class="eyebrow" style="color:#fde047;">Get in touch</span><h2>Need an electrician? Let's sort it.</h2><p>Send a WhatsApp or call — we'll come back with a clear quote.</p>
+  <div class="contact-actions"><a class="btn btn-green" href="https://wa.me/27732426199?text=Hi%20Moyo%20Electrical%2C%20I%20need%20an%20electrician"><svg class="wa-glyph"><use href="#wa"/></svg>WhatsApp Us</a><a class="btn btn-ghost" href="tel:+27732426199">Call +27 73 242 6199</a></div>
+  <span class="num">📞 +27 73 242 6199 · Overport & Durban</span></div>
+</div></section>
+<footer><div class="wrap">© 2026 Moyo Electrical Installations & Renovations · Overport, Durban</div></footer>
+<a class="fab" href="https://wa.me/27732426199?text=Hi%20Moyo%20Electrical%2C%20I%20need%20an%20electrician"><svg class="wa-glyph" style="width:30px;height:30px;"><use href="#wa"/></svg></a>
+</body>
+</html>
